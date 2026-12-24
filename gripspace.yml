@@ -1,11 +1,12 @@
 # CodeMemo Benchmark Gripspace
 #
-# Reproducible environment for running the CodeMemo coding memory benchmark.
-# Pins synapt and mem0 to the exact versions used for published results.
+# Environment for running the CodeMemo coding memory benchmark.
+# Pins synapt and mem0 to the versions named beside the published results,
+# which are withdrawn; see README.md.
 # Dataset: https://huggingface.co/datasets/laynepro/codememo-benchmark
 #
 # Usage:
-#   gr init https://github.com/laynepenney/codememo-benchmark.git
+#   gr init https://github.com/synapt-dev/codememo-benchmark.git
 #   gr sync
 #   gr run setup              # Install deps + download dataset from HF
 #   gr run benchmark          # Run both synapt and mem0 evals
@@ -14,7 +15,7 @@
 
 repos:
   synapt:
-    url: https://github.com/laynepenney/synapt.git
+    url: https://github.com/synapt-dev/recall.git
     path: ./synapt
     revision: v0.6.2
 
