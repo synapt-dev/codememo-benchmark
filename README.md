@@ -5,6 +5,8 @@ dependencies to exact versions so results can be independently verified.
 
 ## Published Results (2026-03-14)
 
+**Withdrawn 2026-12-24: the two systems were not scored on the same questions, and these figures cannot be reproduced from files in this repository.**
+
 | System | Factual | Debug | Architecture | Temporal | Convention | Cross-Session | **Overall** |
 |--------|---------|-------|-------------|----------|------------|---------------|-------------|
 | **synapt v0.6.2** (local 3B) | **97.14** | **100.0** | 92.86 | **90.91** | **80.0** | **86.36** | **90.51** |
