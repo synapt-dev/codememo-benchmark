@@ -1,7 +1,7 @@
 # CodeMemo Benchmark
 
 Workspace for a benchmark of coding memory systems. It pins the versions used;
-the evaluation harness is not in this repository.
+the evaluation harness is in synapt's repository, under `evaluation/codememo`.
 
 ## Published Results (2026-03-14)
 
@@ -15,6 +15,8 @@ the evaluation harness is not in this repository.
 158 questions across 3 coding projects, 6 categories. Same gpt-4o-mini judge for both.
 
 ## Quick Start
+
+**The comparison these steps make is withdrawn; see the note above the results table. The steps are kept as published.**
 
 ```bash
 # Clone this benchmark workspace
@@ -40,7 +42,7 @@ gr run benchmark-mem0     # mem0 only
 | Component | Version | Commit |
 |-----------|---------|--------|
 | synapt | v0.6.2 | `cc32627` |
-| eval harness | kept privately | — |
+| eval harness | synapt's repository, `evaluation/codememo` | — |
 | mem0 | v1.0.5 | tag `v1.0.5` |
 | mem0ai (pip) | 1.0.5 | — |
 | Judge model | gpt-4o-mini | — |
@@ -67,4 +69,4 @@ class SystemUnderTest(Protocol):
     def close(self) -> None: ...
 ```
 
-See `competitor_eval.py` for the Mem0 and Memobase adapter implementations.
+See `evaluation/codememo/competitor_eval.py` in synapt's repository for the Mem0 and Memobase adapter implementations.
