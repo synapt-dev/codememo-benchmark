@@ -1,7 +1,7 @@
 # CodeMemo Benchmark
 
-Reproducible benchmark for evaluating coding memory systems. Pins all
-dependencies to exact versions so results can be independently verified.
+Workspace for a benchmark of coding memory systems. It pins the versions used;
+the evaluation harness is not in this repository.
 
 ## Published Results (2026-03-14)
 
@@ -18,7 +18,7 @@ dependencies to exact versions so results can be independently verified.
 
 ```bash
 # Clone this benchmark workspace
-gr init https://github.com/laynepenney/codememo-benchmark.git
+gr init https://github.com/synapt-dev/codememo-benchmark.git
 cd codememo-benchmark
 
 # Install dependencies
